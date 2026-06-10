@@ -1,0 +1,5 @@
+# Libreria para desarrollar ORM
+sqlmodel>=0.0.22
+
+# Linter para mejorar calidad del código siguiendo reglas PEP 8 
+ruff>=0.4.0
