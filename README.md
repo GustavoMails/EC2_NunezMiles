@@ -230,4 +230,3 @@ Este tipo de consulta resulta más expresivo y legible en SQL puro que mediante 
 
 * Gustavo Miles
 * Jorge Nuñez
-
