@@ -1,0 +1,7 @@
+# Base de datos creada mediante el programa 
+pokedex.db
+
+# Archivos varios
+alembic/versions/*
+.ruff_cache
+__pycache__/*
